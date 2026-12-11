@@ -1,4 +1,4 @@
-👋 Hello! I'm Akshaya Maujey, an AI Developer passionate about creating impactful AI and data-driven solutions.
+👋 Hello! I'm Akshaya Maujey, an AI Product Manager passionate about creating impactful AI and data-driven solutions.
 
 With expertise in Machine Learning, Data Science, and AI-based applications, I enjoy building innovative tools that drive insights and empower decision-making. 
 
